@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "751531648030",
+    "project_id": "a211415-drnazatulaini-project2",
+    "storage_bucket": "a211415-drnazatulaini-project2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751531648030:android:27f8a09fd83b02f1b4fa0f",
+        "android_client_info": {
+          "package_name": "com.example.a211415_drnazatulaini_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUml9zdwwl_uYa7uHzNM--DSwPVE_dBXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
